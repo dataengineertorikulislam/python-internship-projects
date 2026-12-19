@@ -1,0 +1,32 @@
+[
+    {
+        "date": "2026-10-23",
+        "category": "EGG",
+        "amount": 150.0
+    },
+    {
+        "name": "LUNCH",
+        "amount": 250.0,
+        "date": "2026-10-23"
+    },
+    {
+        "name": "Chair",
+        "amount": 4380.0,
+        "date": "2026-10-23"
+    },
+    {
+        "name": "FISH FRY",
+        "amount": 1090.0,
+        "date": "2026-10-23"
+    },
+    {
+        "name": "Lunch",
+        "amount": 555.0,
+        "date": "2026-12-19"
+    },
+    {
+        "name": "Recharge ",
+        "amount": 499.0,
+        "date": "2026-12-19"
+    }
+]
